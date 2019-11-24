@@ -63,10 +63,8 @@ Each variable should be given a descriptive and meaningful name indicating the r
 -Code should be well documented:
 The code should be properly commented for understanding easily. Comments regarding the statements increase the understandability of the code.
 
-
 -Length of functions should not be very large:
 Lengthy functions are very difficult to understand. That’s why functions should be small enough to carry out small work and lengthy functions should be broken into small ones for completing small tasks.
-
 
 -Try not to use GOTO statement:
 GOTO statement makes the program unstructured, thus it reduces the understandability of the program and also debugging becomes difficult.
