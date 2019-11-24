@@ -24,7 +24,7 @@ They will make sure the data of the users are in order.
 
 The Component Diagram
 
-![Cea mai buna diagrama](https://ibb.co/Fnv8YWR)
+![Cea mai buna diagrama](https://imgur.com/lceOnSB)
 
 - add your code and all your resources there, each time you progress with your application
 
