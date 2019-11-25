@@ -2,6 +2,8 @@ Welcome to the Social_Network wiki!
 
 The Social_Network will be a combination of your usual social network combined with the achievements and status of gaming platforms (like Steam, Uplay, Origin, etc.), also having a ""Hangout" option (having created a party that can see each other on the gps). 
 
+We will use an Agile model.
+
 The TEAM:
 
 Angeru Robert is assigned to work with the front-end, thus using:
